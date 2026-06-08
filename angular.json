@@ -3,11 +3,11 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "analytics": "1dae444b-4d69-471c-920d-80d83021c139"
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
-    "alopez": {
+    "eshop": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -26,7 +26,11 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+           "node_modules/bootstrap/dist/css/bootstrap.min.css",
+            "src/styles.css"
+            ],
+	    "scripts": [
+            "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
             ],
             "server": "src/main.server.ts",
             "outputMode": "server",
@@ -65,10 +69,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "alopez:build:production"
+              "buildTarget": "eshop:build:production"
             },
             "development": {
-              "buildTarget": "alopez:build:development"
+              "buildTarget": "eshop:build:development"
             }
           },
           "defaultConfiguration": "development"
